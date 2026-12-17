@@ -47,7 +47,7 @@ Con una fuente de PC: **rojo = +5 V**, **negro = GND**. El amarillo es de 12 V, 
 
 ## Prompt
 
-¿Querés hacer algo parecido con un asistente de IA? Mirá [`prompt.md`](prompt.md), o [`prompt_lite.md`](prompt_lite.md), la versión corta para destrabar Android, apta para casi cualquier tablet Android.
+¿Querés hacer algo parecido con un asistente de IA? Mirá [`prompt.md`](prompt.md), o [`prompt_lite.md`](prompt_lite.md), la versión corta para destrabar Android, apta para casi cualquier tablet Android. Solo se probó con la Nexus 7: los pasos de flasheo asumen `fastboot`, y en equipos que usan otra herramienta (Samsung o varios con MediaTek, por ejemplo) el asistente va a tener que adaptarlos.
 
 ## Versiones
 

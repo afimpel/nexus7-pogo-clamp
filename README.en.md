@@ -47,7 +47,7 @@ With a PC power supply: **red = +5 V**, **black = GND**. Yellow is 12 V, **do no
 
 ## Prompt
 
-Want to build something similar with an AI assistant? See [`prompt.en.md`](prompt.en.md), or [`prompt_lite.en.md`](prompt_lite.en.md), the short version to unstick Android, suitable for almost any Android tablet.
+Want to build something similar with an AI assistant? See [`prompt.en.md`](prompt.en.md), or [`prompt_lite.en.md`](prompt_lite.en.md), the short version to unstick Android, suitable for almost any Android tablet. It has only been tried with the Nexus 7: the flashing steps assume `fastboot`, and on devices that use another tool (Samsung or several MediaTek ones, for example) the assistant will have to adapt them.
 
 ## Versions
 
