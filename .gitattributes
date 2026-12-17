@@ -1,0 +1,3 @@
+# Las imágenes (docs/) quedan en el repo pero no entran en las descargas de los
+# releases (zip/tar.gz que arma GitHub con git archive).
+docs/ export-ignore

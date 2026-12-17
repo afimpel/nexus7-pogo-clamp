@@ -2,7 +2,9 @@
 
 [Español](CHANGELOG.md) · **English**
 
-## 1.0.0 - 2026-12-17
+Versions are named `n7-YYYYMM-vX.Y.Z` (year, month and the number in `VERSION`).
+
+## n7-202612-v1.0.0
 
 - First version: README and prompt in Spanish and English, cover image and wiring diagrams.
 - C-clamp for the side contacts (`STL/pinza-c.stl`).

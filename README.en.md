@@ -47,8 +47,20 @@ With a PC power supply: **red = +5 V**, **black = GND**. Yellow is 12 V, **do no
 
 ## Prompt
 
-Want to build something similar with an AI assistant? See [`prompt.en.md`](prompt.en.md).
+Want to build something similar with an AI assistant? See [`prompt.en.md`](prompt.en.md), or [`prompt_lite.en.md`](prompt_lite.en.md), the short version.
 
 ## Versions
 
-The version is in [`VERSION`](VERSION) and the changes in [`CHANGELOG.en.md`](CHANGELOG.en.md).
+| Release | Branch | What it brings |
+|---|---|---|
+| [`n7-202612-v1.0.0`](https://github.com/afimpel/nexus7-pogo-clamp/releases/tag/n7-202612-v1.0.0) | [`version1.0`](https://github.com/afimpel/nexus7-pogo-clamp/tree/version1.0) | C-clamp for the side contacts, pinout, wiring diagrams and how to get the official Android. |
+
+All versions, in [`docs/versions.en.md`](docs/versions.en.md).
+
+- **Releases:** the full list is in [Releases](https://github.com/afimpel/nexus7-pogo-clamp/releases) and the details of each one in [`CHANGELOG.en.md`](CHANGELOG.en.md). The version is in [`VERSION`](VERSION).
+- **Branches:** each major version has its `versionN.0` branch, pointing to its latest release; `main` is the latest, even if unreleased.
+- **Making a release:** [`docs/make_release.en.md`](docs/make_release.en.md).
+
+## License
+
+[GNU GPL version 3](LICENSE) (copyleft): you can use, change and share it, always with the source and under the same license.

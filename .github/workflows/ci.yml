@@ -1,0 +1,40 @@
+name: CI
+on:
+  push:
+    branches: [main]
+    tags: ['n7-*']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  # VERSION bien escrita y con su sección en los dos CHANGELOG.
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          v=$(cat VERSION)
+          [[ $v =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "VERSION inválida: $v"; exit 1; }
+          for f in CHANGELOG.md CHANGELOG.en.md; do
+            grep -qE "^## n7-[0-9]{6}-v${v//./\\.}$" "$f" || { echo "Falta la versión $v en $f"; exit 1; }
+          done
+
+  # Al empujar un tag n7-AAAAMM-vX.Y.Z, crea el release con las notas del CHANGELOG.
+  release:
+    if: startsWith(github.ref, 'refs/tags/n7-')
+    needs: lint
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          [[ $TAG =~ ^n7-[0-9]{6}-v(.+)$ && ${BASH_REMATCH[1]} == "$(cat VERSION)" ]] || { echo "El tag $TAG no coincide con VERSION"; exit 1; }
+          awk -v t="## $TAG" '$0==t{f=1;next} /^## /{f=0} f' CHANGELOG.md > notes.md
+          test -s notes.md || { echo "Falta la sección $TAG en CHANGELOG.md"; exit 1; }
+          gh release create "$TAG" --verify-tag --title "$TAG" --notes-file notes.md

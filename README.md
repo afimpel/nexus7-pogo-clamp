@@ -47,8 +47,20 @@ Con una fuente de PC: **rojo = +5 V**, **negro = GND**. El amarillo es de 12 V, 
 
 ## Prompt
 
-¿Querés hacer algo parecido con un asistente de IA? Mirá [`prompt.md`](prompt.md).
+¿Querés hacer algo parecido con un asistente de IA? Mirá [`prompt.md`](prompt.md), o [`prompt_lite.md`](prompt_lite.md), la versión corta.
 
 ## Versiones
 
-La versión está en [`VERSION`](VERSION) y los cambios en el [`CHANGELOG.md`](CHANGELOG.md).
+| Release | Rama | Qué trae |
+|---|---|---|
+| [`n7-202612-v1.0.0`](https://github.com/afimpel/nexus7-pogo-clamp/releases/tag/n7-202612-v1.0.0) | [`version1.0`](https://github.com/afimpel/nexus7-pogo-clamp/tree/version1.0) | Pinza en C para los contactos laterales, pinout, diagramas de conexión y cómo conseguir el Android oficial. |
+
+Todas las versiones, en [`docs/versions.md`](docs/versions.md).
+
+- **Releases:** la lista completa está en [Releases](https://github.com/afimpel/nexus7-pogo-clamp/releases) y el detalle de cada una en [`CHANGELOG.md`](CHANGELOG.md). La versión está en [`VERSION`](VERSION).
+- **Ramas:** cada versión mayor tiene su rama `versionN.0`, que apunta a su último release; `main` es lo último, aunque no esté publicado.
+- **Publicar un release:** [`docs/make_release.md`](docs/make_release.md).
+
+## Licencia
+
+[GNU GPL versión 3](LICENSE) (copyleft): podés usarlo, cambiarlo y compartirlo, siempre con el código y bajo la misma licencia.
