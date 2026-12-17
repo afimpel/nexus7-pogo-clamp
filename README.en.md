@@ -47,7 +47,7 @@ With a PC power supply: **red = +5 V**, **black = GND**. Yellow is 12 V, **do no
 
 ## Prompt
 
-Want to build something similar with an AI assistant? See [`prompt.en.md`](prompt.en.md), or [`prompt_lite.en.md`](prompt_lite.en.md), the short version.
+Want to build something similar with an AI assistant? See [`prompt.en.md`](prompt.en.md), or [`prompt_lite.en.md`](prompt_lite.en.md), the short version to unstick Android, suitable for almost any Android tablet.
 
 ## Versions
 

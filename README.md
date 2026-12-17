@@ -47,7 +47,7 @@ Con una fuente de PC: **rojo = +5 V**, **negro = GND**. El amarillo es de 12 V, 
 
 ## Prompt
 
-¿Querés hacer algo parecido con un asistente de IA? Mirá [`prompt.md`](prompt.md), o [`prompt_lite.md`](prompt_lite.md), la versión corta.
+¿Querés hacer algo parecido con un asistente de IA? Mirá [`prompt.md`](prompt.md), o [`prompt_lite.md`](prompt_lite.md), la versión corta para destrabar Android, apta para casi cualquier tablet Android.
 
 ## Versiones
 
